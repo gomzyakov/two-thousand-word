@@ -1,0 +1,14 @@
+.git
+.github
+.idea
+.DS_Store
+**/__pycache__
+*.pyc
+TwoThousandWords
+LOCAL.md
+README.md
+Dockerfile
+docker-compose.yml
+.dockerignore
+.gitignore
+scripts

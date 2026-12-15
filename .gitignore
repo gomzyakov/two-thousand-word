@@ -1,0 +1,11 @@
+.DS_Store
+.idea/
+*.xcuserstate
+**/xcuserdata/
+**/__pycache__/
+*.py[cod]
+.Python
+.env
+.venv/
+node_modules/
+_site/
