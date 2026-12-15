@@ -73,7 +73,9 @@ export function renderMoreView({ container, progress, onRequestReset }) {
     <h2>О приложении</h2>
     <div class="settings-row"><span>Направление</span><strong>RU → SR</strong></div>
     <div class="settings-row"><span>Скрипт</span><strong>Кириллица + латиница</strong></div>
-    <p class="settings-note">Частотный минимум сербского с русским переводом. Прогресс хранится только в этом браузере (localStorage).</p>
+    <p class="settings-note">Частотный минимум сербского с русским переводом. Прогресс хранится только в этом браузере.</p>
+    <p class="settings-note">Разработал <a href="https://github.com/gomzyakov" target="_blank" rel="noopener noreferrer">Александр Гомзяков</a>.</p>
+    <p class="settings-note">Доступно по лицензии MIT. Репозиторий: <a href="https://github.com/gomzyakov/two-thousand-words" target="_blank" rel="noopener noreferrer">github.com/gomzyakov/two-thousand-words</a>.</p>
   `;
 
   stack.append(themeCard, dataCard, aboutCard);

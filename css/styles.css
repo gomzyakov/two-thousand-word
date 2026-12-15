@@ -478,6 +478,13 @@ button {
   line-height: 1.45;
 }
 
+.settings-note a {
+  color: var(--sage);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
 .theme-picker {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
